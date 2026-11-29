@@ -2,9 +2,9 @@
 
 # Blake Marcus
 
-### Software engineer building web products, internal tools, developer tooling, and game prototypes.
+Software engineer building applications, open-source developer tools, and experimental systems.
 
-I like projects where the problem is a little messy and the useful version is not obvious yet. Most of my work starts with figuring out the workflow, cutting unnecessary complexity, and shipping something people can actually use.
+I work across full-stack web development, native macOS applications, developer tooling, and game development, with an emphasis on reliability, maintainability, and real-world usability.
 
 [Portfolio](https://www.blakemarcus.com) · [LinkedIn](https://www.linkedin.com/in/blake-marcus/) · [Email](mailto:marcusb733@gmail.com)
 
@@ -12,74 +12,37 @@ I like projects where the problem is a little messy and the useful version is no
 
 ---
 
-## What I'm working on
+## Featured work
 
-### cOSmo KPI
+### Software products and systems
 
-A local-first dashboard for turning weekly employee KPI exports into something store leaders can review and use.
-
-It started as a practical operations problem: the data existed, but getting from a CSV export to useful coaching information took too much manual work.
-
-The app is built with Next.js, React, TypeScript, and Tailwind CSS. Employee data stays in the browser rather than being sent to a backend.
-
-[View the repository](https://github.com/blakee-marcus/cosmokpi)
-
-### Blake Marcus Studio
-
-I build websites and small software systems for founder-led businesses.
-
-That work has included Next.js sites, Stripe payment flows, onboarding and intake tools, SEO infrastructure, and production deployments through Vercel and GitHub Actions.
-
-[Visit blakemarcus.com](https://www.blakemarcus.com)
-
-### GoBasile
-
-GoBasile is a marketplace and operations platform for independent tech repair shops.
-
-I've worked on inventory management, marketplace listings, shop dashboards, payment flows, and the underlying Flask/PostgreSQL API.
+- **[PlayPane](https://github.com/blakee-marcus/PlayPane)** — a native macOS application that turns a Mac into a console gaming display through a USB HDMI capture card. Built with Swift and AVFoundation, with automatic device recovery, native fullscreen, and capture diagnostics.
+- **[cOSmo KPI](https://github.com/blakee-marcus/cosmokpi)** — a local-first leadership dashboard for importing weekly employee KPI exports, calculating store metrics, and generating newsletter-ready PNG reports. Built with Next.js, React, TypeScript, and Tailwind CSS.
+- **GoBasile** — a marketplace and operations platform for independent tech repair shops. My work has included inventory management, marketplace listings, shop dashboards, payment flows, and the Flask/PostgreSQL API.
+- **Blake Marcus Studio** — websites and small software systems for founder-led businesses, including Next.js sites, Stripe payment flows, onboarding and intake tools, SEO infrastructure, and deployments through Vercel and GitHub Actions.
 
 ### Developer tooling
 
-I've also been building tools for AI-assisted development.
+- **[Kalshi Doctor](https://github.com/blakee-marcus/kalshi-api-engineering)** — a Python engineering toolkit and agent skill for catching common authentication, pricing, WebSocket, and protocol mistakes in Kalshi API integrations.
+- **[Tailwind CSS Agent Skill](https://github.com/blakee-marcus/tailwindcss-skill)** — version-aware Tailwind guidance with benchmark fixtures and generated-CSS verification.
+- **[Next.js Agent Skill](https://github.com/blakee-marcus/nextjs-skill)** — source-grounded guidance for Next.js migrations, debugging, caching, and architectural boundaries.
 
-[Kalshi Doctor](https://github.com/blakee-marcus/kalshi-api-engineering) catches common mistakes in Kalshi API integrations and packages the underlying knowledge as an agent skill.
+### Experimental systems
 
-[Next.js Agent Skill](https://github.com/blakee-marcus/nextjs-skill) and [Tailwind CSS Agent Skill](https://github.com/blakee-marcus/tailwindcss-skill) give coding agents version-aware guidance grounded in the current framework documentation.
+- **Diceward** — an experimental roguelike tower-defense game built with Godot and GDScript, exploring deterministic combat, cross-hero interactions, randomized upgrades, and simulation-based balancing.
 
-### Game projects
+## Technical stack
 
-I use Unity to prototype game mechanics and interaction systems.
-
-Most of that work has centered on puzzle systems, dice mechanics, progression, combat, and figuring out how much complexity a mechanic actually needs before it becomes fun.
-
----
-
-## Tools I reach for
-
-**Web:** TypeScript, Next.js, React, Tailwind CSS, Vite
-
-**Backend and data:** Python, Flask, PostgreSQL, SQLAlchemy
-
-**Product and infrastructure:** Stripe, Vercel, GitHub Actions, Git, Figma
-
-**Games:** Unity, C#
-
-The stack changes depending on the project. I care more about keeping the architecture understandable and the feedback loop short than using a particular framework.
-
----
+| Area | Technologies |
+| --- | --- |
+| Languages | TypeScript, JavaScript, Python, Swift, C#, GDScript |
+| Web | Next.js, React, Tailwind CSS, Vite |
+| Native macOS | SwiftUI, AVFoundation, Swift Package Manager |
+| Backend and data | Flask, PostgreSQL, SQLAlchemy |
+| Infrastructure | GitHub Actions, Vercel, Stripe, Git |
+| Game development | Godot, Unity |
+| Developer tooling | Agent Skills, CLI tools, automated verification |
 
 ## How I work
 
-I usually start with the smallest version that can answer the important question.
-
-For product work, that means understanding the actual workflow before designing around it. For engineering work, it means keeping boundaries clear, making failures observable, and testing the parts that would be expensive to get wrong.
-
-I prefer shipping a focused system and learning from it over designing a large architecture around assumptions.
-
----
-
-## Elsewhere
-
-[blakemarcus.com](https://www.blakemarcus.com)
-[LinkedIn](https://www.linkedin.com/in/blake-marcus/)
-[Email](mailto:marcusb733@gmail.com)
+I start by understanding the real workflow, then build the smallest version that can answer the important question. I prefer focused systems that produce useful evidence over large architectures built on assumptions.
